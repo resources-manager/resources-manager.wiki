@@ -1,1 +1,1 @@
-Welcome to the resources-manager-webui wiki!
+Welcome to the resources-manager-api wiki!
